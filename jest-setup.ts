@@ -1,1 +1,2 @@
-import '@testing-library/jest-native/extend-expect';
+// Test framework setup. Add global mocks/setup here when needed.
+export {};
