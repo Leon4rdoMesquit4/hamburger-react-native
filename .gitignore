@@ -3,6 +3,9 @@
 # dependencies
 node_modules/
 
+# brainstorming mockups
+.superpowers/
+
 # Expo
 .expo/
 dist/
