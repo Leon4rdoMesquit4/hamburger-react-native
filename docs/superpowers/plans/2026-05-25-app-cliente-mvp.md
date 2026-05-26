@@ -96,7 +96,7 @@ jest.config.js               ← preset jest-expo
 **Files:**
 - Modify: `package.json`
 
-- [ ] **Step 1: Instalar Expo Router e peers**
+- [x] **Step 1: Instalar Expo Router e peers**
 
 ```bash
 npx expo install expo-router react-native-screens react-native-gesture-handler expo-linking expo-constants
@@ -104,25 +104,25 @@ npx expo install expo-router react-native-screens react-native-gesture-handler e
 
 Expected: `package.json` ganha entradas para os 5 pacotes, sem erros.
 
-- [ ] **Step 2: Instalar AsyncStorage**
+- [x] **Step 2: Instalar AsyncStorage**
 
 ```bash
 npx expo install @react-native-async-storage/async-storage
 ```
 
-- [ ] **Step 3: Instalar state, query, forms, datas**
+- [x] **Step 3: Instalar state, query, forms, datas**
 
 ```bash
 npm install @tanstack/react-query zustand react-hook-form zod @hookform/resolvers date-fns
 ```
 
-- [ ] **Step 4: Instalar deps de teste**
+- [x] **Step 4: Instalar deps de teste**
 
 ```bash
 npm install --save-dev jest jest-expo @testing-library/react-native @testing-library/jest-native @types/jest
 ```
 
-- [ ] **Step 5: Verificar instalação**
+- [x] **Step 5: Verificar instalação**
 
 ```bash
 npx tsc --noEmit
@@ -130,7 +130,7 @@ npx tsc --noEmit
 
 Expected: zero erros (nada novo ainda importado).
 
-- [ ] **Step 6: Commit**
+- [x] **Step 6: Commit**
 
 ```bash
 git add package.json package-lock.json

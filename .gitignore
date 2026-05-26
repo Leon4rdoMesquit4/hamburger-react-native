@@ -6,6 +6,9 @@ node_modules/
 # brainstorming mockups
 .superpowers/
 
+# claude code session state
+.claude/ralph-loop.local.md
+
 # Expo
 .expo/
 dist/
